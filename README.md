@@ -1,6 +1,6 @@
 # Phishing URL Detection System
 
-A machine learning project that analyzes URL characteristics to identify potentially phishing links.
+A machine learning-based cybersecurity project that focuses on detecting potentially phishing URLs by analyzing their structural characteristics. The system extracts numerical features such as URL length, domain information, HTTPS usage, digit patterns and special characters, and uses a trained classification model to distinguish between phishing and legitimate URLs. It also includes an interactive Streamlit application that allows users to submit URLs and view the model's predictions.
 
 ## About the Project
 
